@@ -5,6 +5,7 @@
 * It's hidden by default ,so none can see.
 * But There are some hot key !! 
 * You can Press 'ctrl+h' to show the running window.
+* It can show you the important information about your device and also takes all the logs what you r doing, what you are typing all. 
 * There is another hotkey to hide and also has a button called Hide.
 
 ***
